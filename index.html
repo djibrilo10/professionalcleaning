@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cleaner Sudbury — Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+    <div id="google_translate_element" style="position: fixed; top: 20px; right: 20px; z-index: 9999;"></div>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Cleaner Sudbury</h1>
+      <p class="tag">Nettoyage professionnel • People-first • Écoresponsable</p>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">À propos</a>
+      <a href="#contact" class="cta">Contact</a>
+    </nav>
+    <button class="mobile-toggle" aria-label="menu">☰</button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h2 class="anim-reveal">Nettoyage professionnel à Sudbury</h2>
+        <p class="lead">Résidentiel, commercial, industriel — solutions complètes, produits sûrs, équipe formée.</p>
+        <div class="hero-actions">
+          <a href="#contact-location" class="btn primary">Nominer la location</a>
+          <a href="services.html" class="btn ghost">Voir nos services</a>
+        </div>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <!-- Remplace les chemins par tes images -->
+        <img src="https://thumbs.dreamstime.com/b/cleaning-team-staff-uniform-cleaning-team-staff-uniform-face-mask-213657576.jpg" alt="Équipe Cleaner Sudbury en action">
+      </div>
+    </section>
+
+    <!-- Quick services / community -->
+    <section class="quick-services">
+      <h3 class="section-title">Community clean-up & Services</h3>
+      <div class="cards">
+        <article class="card floaty">
+          <h4>Community Clean-Up</h4>
+          <p>Organisation d’événements, collecte, recyclage et sensibilisation locale.</p>
+          <a href="services.html#community" class="link">En savoir plus →</a>
+        </article>
+
+        <article class="card floaty delay-1">
+          <h4>Services Résidentiels</h4>
+          <p>Entretien hebdomadaire, nettoyages profonds, désinfection.</p>
+          <a href="services.html#residential" class="link">Voir options →</a>
+        </article>
+
+        <article class="card floaty delay-2">
+          <h4>Service Industriel</h4>
+          <p>Solutions conformes aux normes, nettoyage d’équipements, surfaces techniques.</p>
+          <a href="services.html#industrial" class="link">Voir industriel →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- People First -->
+    <section class="people-first">
+      <div class="pf-left">
+        <h3>People First</h3>
+        <p>Notre priorité : la sécurité et la dignité de nos clients & employés. Formation continue et environnement inclusif.</p>
+        <ul>
+          <li>Formation certifiée</li>
+          <li>Équipe locale</li>
+          <li>Support & garanties</li>
+        </ul>
+      </div>
+      <div class="pf-right">
+        <div class="rotating-badge">Qualité</div>
+      </div>
+    </section>
+
+    <!-- Hours / CTA -->
+    <section class="hours-cta">
+      <div class="hours">
+        <h4>Horaires</h4>
+        <table>
+          <tr><td>Lundi - Vendredi</td><td>08:00 — 18:00</td></tr>
+          <tr><td>Samedi</td><td>09:00 — 14:00</td></tr>
+          <tr><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+      <div class="cta-box">
+        <h4>Besoin d'un nettoyage maintenant ?</h4>
+        <a href="#contact" class="btn primary">Contactez-nous</a>
+        <a href="services.html#careers" class="btn ghost">Postuler</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact modal (CSS-only via :target). Deux variantes : #contact et #contact-location -->
+  <div id="contact" class="contact-modal" aria-hidden="true">
+    <div class="modal-panel">
+      <a class="close" href="#">✕</a>
+      <h3>Contactez Cleaner Sudbury</h3>
+      <form action="#" class="contact-form">
+        <label>Nom<input type="text" name="name" placeholder="Votre nom"></label>
+        <label>Email<input type="email" name="email" placeholder="email@exemple.com"></label>
+        <label>Message<textarea name="message" rows="4" placeholder="Que pouvons-nous faire pour vous ?"></textarea></label>
+        <label>Localisation<input type="text" name="location" placeholder="Adresse ou ville (ex: Sudbury)"></label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Envoyer</button>
+          <a href="#" class="btn ghost">Annuler</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="contact-location" class="contact-modal" aria-hidden="true">
+    <div class="modal-panel">
+      <a class="close" href="#">✕</a>
+      <h3>Nominer la location — Cleaner Sudbury</h3>
+      <form action="#" class="contact-form">
+        <label>Nom<input type="text" name="name" placeholder="Votre nom"></label>
+        <label>Email<input type="email" name="email" placeholder="email@exemple.com"></label>
+        <label>Localisation<input type="text" name="location" value="Sudbury" ></label>
+        <label>Type de service
+          <select name="service">
+            <option>Résidentiel</option>
+            <option>Commercial</option>
+            <option>Industriel</option>
+            <option>Community Clean-Up</option>
+          </select>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Nominer</button>
+          <a href="#" class="btn ghost">Annuler</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Cleaner Sudbury — Tous droits réservés</p>
+      
+    </div>
+  </footer>
+
+  <!-- small no-JS fallback for year -->
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {pageLanguage: 'fr'},
+        'google_translate_element'
+      );
+    }
+    </script>
+    
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+</body>
+</html>

@@ -1,0 +1,191 @@
+/* style.css pour Cleaner Sudbury
+   Remplacez images/* par vos images.
+   Beaucoup d'animations, variations de couleurs et effets */
+   :root{
+    --bg:#0f1724;
+    --card:#0b1220;
+    --accent1: #00c2a8;
+    --accent2: #7b61ff;
+    --muted: #9aa4b2;
+    --glass: rgba(255,255,255,0.04);
+    --radius: 14px;
+    --maxw: 1200px;
+    --gap: 18px;
+    --elev: 16px;
+    --accent: #3B82F6;
+
+  }
+  h1, h2, h3 {
+    color: var(--accent);
+  }
+  /* Reset basique */
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg, #021021 0%, #061022 45%, #081527 100%);
+    color:#e8eef6;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+    padding-bottom:60px;
+  }
+  
+  /* Header */
+  .site-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:var(--gap);
+    padding:18px 28px;
+    background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    backdrop-filter: blur(6px);
+    position:sticky;
+    top:0;
+    z-index:40;
+    border-bottom:1px solid rgba(255,255,255,0.03);
+  }
+  .brand h1{font-size:1.1rem;letter-spacing:0.6px}
+  .tag{font-size:0.8rem;color:var(--muted)}
+  .main-nav a{margin-left:14px;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;transition:all .25s}
+  .main-nav a:hover{color:white;background:rgba(255,255,255,0.03);transform:translateY(-2px)}
+  .cta{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021; padding:8px 12px;border-radius:10px;font-weight:700}
+  
+  /* Hero */
+  .hero{
+    max-width:var(--maxw);
+    margin:28px auto;
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:28px;
+    align-items:center;
+    padding:28px;
+  }
+  .hero-inner h2{font-size:2.2rem;margin-bottom:8px;line-height:1.05; background:linear-gradient(90deg,var(--accent1),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .lead{color:var(--muted);margin-bottom:12px}
+  .hero-actions{display:flex;gap:12px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,0.04);transition:transform .18s, box-shadow .18s}
+  .btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.4)}
+  .btn.primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px dashed rgba(255,255,255,0.04)}
+  
+  /* hero image */
+  .hero-image img{width:100%;height:300px;object-fit:cover;border-radius:14px;box-shadow:0 12px 40px rgba(7,9,14,0.7);transform:translateY(0);transition:transform .6s ease}
+  .hero-image img:hover{transform:translateY(-8px) rotate(-0.8deg)}
+  
+  /* Cards */
+  .quick-services{max-width:var(--maxw);margin:18px auto;padding:18px}
+  .section-title{font-size:1.2rem;margin-bottom:14px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow: 0 6px 24px rgba(2,6,12,0.6)}
+  .card h4{margin-bottom:8px}
+  .link{color:var(--accent1);text-decoration:none;font-weight:600}
+  
+  /* floaty animation on cards */
+  @keyframes floaty {
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-8px)}
+    100%{transform:translateY(0)}
+  }
+  .floaty{animation: floaty 6s ease-in-out infinite}
+  .delay-1{animation-delay:0.6s}
+  .delay-2{animation-delay:1.2s}
+  
+  /* people first */
+  .people-first{display:flex;gap:20px;max-width:var(--maxw);margin:30px auto;padding:24px;border-radius:14px;background:linear-gradient(90deg, rgba(123,97,255,0.06), rgba(0,194,168,0.04));align-items:center}
+  .pf-left{flex:1}
+  .rotating-badge{
+    width:110px;height:110px;border-radius:18px;background:linear-gradient(180deg,var(--accent2),var(--accent1));
+    display:flex;align-items:center;justify-content:center;font-weight:800;color:#021;font-size:1.05rem;transform:rotate(0);
+    animation: spin 12s linear infinite;
+  }
+  @keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+  
+  /* hours & CTA */
+  .hours-cta{display:flex;gap:22px;max-width:var(--maxw);margin:22px auto;padding:18px}
+  .hours, .cta-box{flex:1;background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+  .hours table{width:100%;color:var(--muted)}
+  .cta-box h4{margin-bottom:12px}
+  
+  /* Services / pages */
+  .services-hero{max-width:var(--maxw);margin:18px auto;padding:22px}
+  .services-grid{max-width:var(--maxw);margin:18px auto;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+  .services-grid .service{display:flex;gap:16px;align-items:center}
+  .services-grid img{width:220px;height:140px;object-fit:cover;border-radius:10px;box-shadow:0 10px 30px rgba(3,6,10,0.6)}
+  
+  /* community cards */
+  .community-cleanup .events{display:flex;gap:12px;margin-top:12px}
+  .event-card{flex:1;padding:14px;border-radius:12px;background:linear-gradient(90deg, rgba(123,97,255,0.03), rgba(0,194,168,0.02));border:1px solid rgba(255,255,255,0.02)}
+  
+  /* products */
+  .product-list{display:flex;gap:12px;margin-top:10px}
+  .product{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+  
+  /* careers */
+  .careers ul{margin:12px 0 18px 18px}
+  
+  /* About page */
+  .about-hero{max-width:var(--maxw);margin:18px auto;padding:18px}
+  .values-grid{display:flex;gap:12px;margin-top:12px}
+  .value{flex:1;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(0,0,0,0.12), rgba(255,255,255,0.02));text-align:center}
+  
+  /* image map */
+  .imagemap .map-img{width:100%;max-width:900px;border-radius:12px}
+  
+  /* contact modal :target */
+  .contact-modal{
+    position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    background:rgba(2,6,12,0.7);visibility:hidden;opacity:0;transform:scale(.98);
+    transition:all .25s ease;z-index:80;
+  }
+  .contact-modal:target{visibility:visible;opacity:1;transform:scale(1)}
+  .modal-panel{width:clamp(320px, 70%, 720px);background:#eef11a;
+    ;padding:22px;border-radius:14px;position:relative;border:1px solid rgba(255,255,255,0.04)}
+  .close{position:absolute;right:12px;top:8px;text-decoration:none;color:var(--muted)}
+  .contact-form label{display:block;margin-bottom:10px}
+  .contact-form input,.contact-form textarea,.contact-form select{
+    width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit
+  }
+  .form-actions{display:flex;gap:10px;margin-top:12px}
+  
+  
+  /* Footer */
+  .site-footer{position:fixed;left:0;right:0;bottom:0;padding:10px 20px;background:linear-gradient(90deg, rgba(0,0,0,0.3), rgba(255,255,255,0.02));border-top:1px solid rgba(255,255,255,0.03)}
+  .site-footer .small{font-size:0.75rem;color:var(--muted)}
+  
+  /* micro animations */
+  .anim-reveal{opacity:0;transform:translateY(18px);animation:reveal .9s cubic-bezier(.2,.9,.2,1) forwards}
+  @keyframes reveal{to{opacity:1;transform:none}}
+  
+  /* small screens */
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;padding:16px}
+    .cards{grid-template-columns:1fr}
+    .people-first{flex-direction:column}
+    .services-grid .service{flex-direction:column}
+    .site-header{flex-wrap:wrap}
+  }
+  
+  /* decorative gradient background animated */
+  body::before{
+    content:"";
+    position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vh;background:radial-gradient(circle at 10% 10%, rgba(123,97,255,0.12), transparent 20%), radial-gradient(circle at 80% 40%, rgba(0,194,168,0.12), transparent 18%);filter:blur(40px);z-index:0;pointer-events:none;opacity:0.9;mix-blend-mode:screen;
+    animation: drift 18s linear infinite;
+  }
+  @keyframes drift{0%{transform:translateY(0) rotate(0)}50%{transform:translateY(-30px) rotate(8deg)}100%{transform:translateY(0) rotate(0)}}
+  
+  /* aesthetic tiny touches */
+  a.link, .btn, .cta { text-shadow: 0 1px 0 rgba(0,0,0,0.35); }
+  .value {
+    background: var(--accent);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    display: inline-block;
+    cursor: pointer;
+    transition: .3s ease;
+  }
+  .value:hover {
+    opacity: .85;
+  }
+  
+  
